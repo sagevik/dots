@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- normalized to the shared icon box (ink y 1..13, centered);
+       the drawing below is in its original 14x14 coordinates -->
+  <g transform="matrix(1.0230 0 0 1.0230 -0.1611 -0.2992)">
+    <!-- Alarm clock. Drawn on a 14x14 pixel grid (= Theme.iconSize) so the
+         hands land on whole pixels at 1x and 2x; other sizes soften slightly.
+         White on purpose: BarIcon tints it to the module's color. -->
+    <!-- face (r=5 at 7,8) with the hands cut out (even-odd) -->
+    <path fill="#ffffff" fill-rule="evenodd"
+          d="M7 3A5 5 0 1 1 6.99 3Z M6 5h1v3h3v1H6z"/>
+    <!-- bells: arcs concentric with the face, r=6.9 -->
+    <path fill="none" stroke="#ffffff" stroke-width="1.75"
+          d="M12.98 4.55A6.9 6.9 0 0 0 10.45 2.02 M3.55 2.02A6.9 6.9 0 0 0 1.02 4.55"/>
+  </g>
+</svg>

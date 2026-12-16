@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- Copy: two stacked sheets. Drawn on the shared icon box
+       (ink x/y 1..13, centered), square corners, 1.5 px strokes.
+       Back sheet is an L with a 1 px gap to the front sheet.
+       White on purpose: BarIcon tints it to the owner's color. -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M1 1 L9 1 L9 4 L7.5 4 L7.5 2.5 L2.5 2.5 L2.5 7.5 L4 7.5 L4 9 L1 9Z M5 5 L13 5 L13 13 L5 13Z M6.5 6.5 L6.5 11.5 L11.5 11.5 L11.5 6.5Z"/>
+</svg>

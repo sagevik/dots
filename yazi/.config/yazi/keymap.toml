@@ -1,0 +1,60 @@
+[[mgr.prepend_keymap]]
+on = ["g", "c"]
+run = "cd ~/Develop"
+desc = "Cd to ~/Develop"
+
+[[mgr.prepend_keymap]]
+on = ["g", "d"]
+run = "cd ~/Documents"
+desc = "Cd to ~/Documents"
+
+[[mgr.prepend_keymap]]
+on = ["g", "D"]
+run = "cd ~/Downloads"
+desc = "Cd to ~/Downloads"
+
+[[mgr.prepend_keymap]]
+on = ["g", "p"]
+run = "cd ~/Pictures"
+desc = "Cd to ~/Pictures"
+
+[[mgr.prepend_keymap]]
+on = ["g", "s"]
+run = "cd ~/scripts"
+desc = "Cd to ~/scripts"
+
+[[mgr.prepend_keymap]]
+on = ["g", "t"]
+run = "cd ~/temp"
+desc = "Cd to ~/temp"
+
+[[mgr.prepend_keymap]]
+on = "<C-n>"
+run = "shell -- dragon-drop %s --and-exit"
+
+[[mgr.prepend_keymap]]
+on = ["e", "p"]
+run = "shell -- photocraft %s"
+desc = "Edit in photocraft"
+
+[[mgr.prepend_keymap]]
+on = ["e", "g"]
+run = "shell -- gimp %s"
+desc = "Edit in gimp"
+
+[[mgr.prepend_keymap]]
+on = ["e", "s"]
+run = "shell -- satty --filename %s --output-filename %s"
+# run = 'shell -- f=%s; satty --filename "$f" --output-filename "${f%.*}-annotated.${f##*.}"'
+desc = "Annotate in satty"
+
+[[mgr.prepend_keymap]]
+on = ["e", "i"]
+run = "shell -- inkscape %s"
+desc = "Edit in inkscape"
+
+[[mgr.prepend_keymap]]
+on = ["e", "v"]
+run = "shell -- vectorcraft %s"
+desc = "Edit in vectorcraft"
+

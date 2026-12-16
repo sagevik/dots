@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- CPU alternative (calmer): two notches per side, hollow center, no die.
+       To use: replace assets/icons/cpu.svg with this file. Drawn on a 14x14 grid (= Theme.iconSize); outline
+       generated as polygons (curves sampled), no clip/mask needed.
+       White on purpose: BarIcon tints it to the module's color. -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M9.75 1.00 L9.75 3.00 L8.25 3.00 L8.25 1.00 L5.75 1.00 L5.75 3.00 L4.25 3.00 L4.25 1.00 L1.00 1.00 L1.00 4.25 L3.00 4.25 L3.00 5.75 L1.00 5.75 L1.00 8.25 L3.00 8.25 L3.00 9.75 L1.00 9.75 L1.00 13.00 L4.25 13.00 L4.25 11.00 L5.75 11.00 L5.75 13.00 L8.25 13.00 L8.25 11.00 L9.75 11.00 L9.75 13.00 L13.00 13.00 L13.00 9.75 L11.00 9.75 L11.00 8.25 L13.00 8.25 L13.00 5.75 L11.00 5.75 L11.00 4.25 L13.00 4.25 L13.00 1.00Z M9.00 9.00 L5.00 9.00 L5.00 5.00 L9.00 5.00Z"/>
+</svg>

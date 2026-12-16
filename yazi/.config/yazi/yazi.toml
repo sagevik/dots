@@ -1,0 +1,32 @@
+[mgr]
+ratio = [1, 3, 4]
+sort_by = "alphabetical"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = false
+linemode = "size_and_mtime"
+show_hidden = false
+show_symlink = true
+
+[preview]
+tab_size = 2
+max_width = 600
+max_height = 900
+
+open = [
+	{ run = "xdg-open %s", desc = "Open" },
+]
+
+[opener]
+photocraft = [
+  { run = 'photocraft "%s"', orphan = true, desc = "PhotoCraft", for = "unix" },
+]
+vectorcraft = [
+  { run = 'vectorcraft "%s"', orphan = true, desc = "VectorCraft", for = "unix" },
+]
+
+[open]
+prepend_rules = [
+  { url = "*.pcraft", use = [ "photocraft", "extract" ] },
+  { url = "*.vectorcraft", use = [ "vectorcraft", "extract" ] },
+]

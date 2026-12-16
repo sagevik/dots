@@ -1,0 +1,65 @@
+# Matched by panel description, so one file serves several laptops.
+# Profile names: <host>, <host>-docked, <host>-clamshell (lid.sh builds them);
+# machines without their own profiles use the generic laptop* profiles at the end.
+# -docked MUST come before -clamshell: identical output sets, first match wins.
+
+# jester
+profile jester {
+    output "BOE 0x0AE0 Unknown" enable mode 2560x1600@60.002Hz position 0,0 scale 1.25
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile jester-docked {
+    output "BOE 0x0AE0 Unknown" enable mode 2560x1600@60.002Hz position 0,320 scale 1.25
+    output * enable position 2048,0
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile jester-clamshell {
+    output "BOE 0x0AE0 Unknown" disable
+    output * enable position 0,0
+}
+
+# p1
+output "BOE 0x0D43 Unknown" {
+    mode 3840x2400@60Hz
+    scale 2
+    alias $P1_EDP
+}
+
+profile p1 {
+    output $P1_EDP enable position 0,0
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile p1-docked {
+    output $P1_EDP enable position 0,240
+    output * enable position 1920,0
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile p1-clamshell {
+    output $P1_EDP disable
+    output * enable position 0,0
+    exec $HOME/.config/mango/scripts/lid.sh modes
+}
+
+# Any other laptop (fresh installs, test machines): lid.sh falls back to these
+# when there is no <host> profile. Keep them last so the panel-specific
+# profiles above win.
+profile laptop {
+    output eDP-1 enable position 0,0
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile laptop-docked {
+    output eDP-1 enable position 0,0
+    output * enable
+    exec $HOME/.config/mango/scripts/lid.sh hook
+}
+
+profile laptop-clamshell {
+    output eDP-1 disable
+    output * enable position 0,0
+    exec $HOME/.config/mango/scripts/lid.sh modes
+}

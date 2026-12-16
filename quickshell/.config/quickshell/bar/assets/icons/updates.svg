@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- Updates: arrow down into a tray. Drawn on a 14x14 pixel grid
+       (= Theme.iconSize); 2px strokes on whole pixels.
+       White on purpose: BarIcon tints it to the module's color. -->
+  <!-- arrow -->
+  <path fill="#ffffff" d="M6 1h2v4h3l-4 4-4-4h3z"/>
+  <!-- tray -->
+  <path fill="#ffffff" d="M1 8h2v3h8V8h2v5H1z"/>
+</svg>

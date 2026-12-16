@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- normalized to the shared icon box (ink y 1..13, centered);
+       the drawing below is in its original 14x14 coordinates -->
+  <g transform="matrix(0.8086 0 0 0.8086 0.7776 1.3396)">
+    <!-- Bluetooth: a device is connected. Drawn on a 14x14 grid (= Theme.iconSize); outline
+         generated as polygons (curves sampled), no clip/mask needed.
+         White on purpose: BarIcon tints it to the module's color. -->
+    <path fill="#ffffff" fill-rule="evenodd" d="M6.35 7.00 L3.51 9.43 L3.46 9.48 L3.41 9.54 L3.37 9.60 L3.33 9.66 L3.30 9.73 L3.28 9.80 L3.26 9.87 L3.25 9.94 L3.25 10.02 L3.26 10.09 L3.27 10.16 L3.29 10.23 L3.31 10.30 L3.35 10.37 L3.39 10.43 L3.43 10.49 L3.48 10.54 L3.54 10.59 L3.60 10.63 L3.66 10.67 L3.73 10.70 L3.80 10.72 L3.87 10.74 L3.94 10.75 L4.02 10.75 L4.09 10.74 L4.16 10.73 L4.23 10.71 L4.30 10.69 L4.37 10.65 L4.43 10.61 L4.49 10.57 L6.75 8.63 L6.75 14.31 L7.00 14.42 L12.15 10.00 L8.65 7.00 L12.15 4.00 L7.00 -0.42 L6.75 -0.31 L6.75 5.37 L4.49 3.43 L4.43 3.39 L4.37 3.35 L4.30 3.31 L4.23 3.29 L4.16 3.27 L4.09 3.26 L4.02 3.25 L3.94 3.25 L3.87 3.26 L3.80 3.28 L3.73 3.30 L3.66 3.33 L3.60 3.37 L3.54 3.41 L3.48 3.46 L3.43 3.51 L3.39 3.57 L3.35 3.63 L3.31 3.70 L3.29 3.77 L3.27 3.84 L3.26 3.91 L3.25 3.98 L3.25 4.06 L3.26 4.13 L3.28 4.20 L3.30 4.27 L3.33 4.34 L3.37 4.40 L3.41 4.46 L3.46 4.52 L3.51 4.57Z M8.25 5.37 L8.25 2.63 L9.85 4.00Z M8.25 8.63 L9.85 10.00 L8.25 11.37Z"/>
+  </g>
+</svg>

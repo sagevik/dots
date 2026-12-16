@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- Battery charging: solid battery with the bolt cut out (transparent). Drawn on a 14x14 grid (= Theme.iconSize); outline
+       generated as polygons (curves sampled), no clip/mask needed.
+       White on purpose: BarIcon tints it to the module's color. -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M5.00 1.00 L5.00 2.00 L3.00 2.00 L3.00 13.00 L11.00 13.00 L11.00 2.00 L9.00 2.00 L9.00 1.00Z M7.22 6.60 L9.69 6.60 L5.66 12.09 L6.78 8.40 L4.31 8.40 L8.34 2.91Z"/>
+</svg>

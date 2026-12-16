@@ -1,0 +1,58 @@
+# marks configuration
+# Location: $XDG_CONFIG_HOME/marks/config
+# Automatically use the fetched page title as the bookmark name without prompting.
+# When false (default), wmenu opens pre-filled with the title so you can select it.
+autoname = false
+
+# Default browser(s). A single value is used directly with no prompt.
+# Multiple values (bracketed, comma-separated) trigger a wmenu chooser
+# every time a bookmark is opened, unless a category overrides it below.
+default_browser = chromium
+
+# -- wmenu appearance -----------------------------------------------------------
+wmenu_font   = Hack Bold 20   # passed to wmenu -f
+wmenu_width  = 1600           # passed to wmenu -w
+wmenu_lines  = 20             # maximum visible lines in the dropdown (-l cap)
+wmenu_center = true           # center the menu on screen (-c)
+
+# -- Categories -----------------------------------------------------------------
+# Add as many [category "name"] blocks as you like.
+# Each category gets its own bookmark file and an optional browser override.
+# At least one category must be added
+#
+# browser options per category:
+#   (omitted)  -> use default_browser (single = direct, multiple = prompt)
+#   ask        -> always prompt using default_browser, even with one entry
+#   <name>     -> always use this exact browser, no prompt
+#
+# [category "reading"]
+# file    = ~/marks/reading.txt
+# browser = chromium # inherits default_browser when omitted
+
+[category "work"]
+[prefix "WO"]
+file    = ~/Documents/bookmarks/bookmarks_work.txt
+browser = workbrowser # inherits default_browser when omitted
+
+[category "wreading"]
+[prefix "WR"]
+file    = ~/Documents/bookmarks/reading_work.txt
+delete_on_open = true
+browser = workbrowser # inherits default_browser when omitted
+
+[category "personal"]
+[prefix "BM"]
+file    = ~/personal/bookmarks/bookmarks.txt
+
+[category "develop"]
+[prefix "DV"]
+file    = ~/personal/bookmarks/develop.txt
+
+[category "youtube"]
+[prefix "YT"]
+file    = ~/personal/bookmarks/youtube.txt
+
+[category "reading"]
+[prefix "RL"]
+file = ~/personal/bookmarks/reading.txt
+delete_on_open = true

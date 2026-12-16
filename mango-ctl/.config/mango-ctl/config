@@ -1,0 +1,22 @@
+# mango-ctl config - copy to ~/.config/mango-ctl/config
+# (or $XDG_CONFIG_HOME/mango-ctl/config, or point $MANGO_CTL_CONFIG at it).
+# Check it with: mango-ctl config
+
+# App-id display overrides: "real app id" = "label shown in menus".
+# Used by `mango-ctl switch`. Only the label changes; selecting a row still
+# focuses that exact window. Find real app ids with `mango-ctl list`.
+# Matching is exact and case-sensitive. Labels over 15 chars are truncated.
+# '=' and ':' are both accepted; quote keys containing either.
+[app-ids]
+"chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default" = "Gmail"
+"chrome-agimnkijcaahngcdmfeangaknmldooml-Default" : "YouTube"
+"org.keepassxc.KeePassXC" = "KeePassXC"
+"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default" = "Teams"
+"chrome-gobdlogalfmdnjhnapggnpbcpbahdomh-Default" = "V7 Darwin"
+"chrome-chat.mistral.ai__chat-lechat" = "LeChat"
+"chrome-grok.com__-grok" = "Grok"
+"chrome-claude.ai__-claude" = "Claude"
+"chrome-chatgpt.com__-chatgpt" = "ChatGPT"
+"chrome-discord.com__channels_@me-discord" = "Discord"
+"chrome-web.whatsapp.com__-whatsapp" = "WhatsApp"
+# org.mozilla.firefox = Firefox

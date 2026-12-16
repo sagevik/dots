@@ -1,0 +1,30 @@
+# colors
+color background          default   default
+color listnormal          default   default
+color listfocus           black     cyan     bold
+color listnormal_unread   green     default  bold
+color listfocus_unread    black     green    bold
+color info                black     yellow   bold
+color article             default   default
+
+# highlights
+highlight article "^(Feed|Link):.*$" cyan default bold
+highlight article "^(Title):.*$" yellow default bold
+highlight article "^(Date|Author):.*$" cyan default bold
+highlight article "^(Feed|Link|Title|Date|Author):" red default bold
+# highlight article "^(Title|Date|Author):.*$" cyan default bold
+highlight article "https?://[^ ]+" green default underline
+highlight article "\\[[0-9]+\\]" cyan default bold
+highlight article "\\[image\\ [0-9]+\\]" color10 default bold
+highlight feedlist "^─.*$" color6 color0 bold
+
+# keybinds
+bind k everywhere up
+bind j everywhere down
+
+# feeds config
+datetime-format "%b %a %d  %R"
+# datetime-format "%Y-%m-%d, %R"
+keep-articles-days 30
+max-items 100
+cleanup-on-quit yes

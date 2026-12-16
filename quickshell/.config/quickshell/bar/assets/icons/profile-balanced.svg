@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- normalized to the shared icon box (ink y 1..13, centered);
+       the drawing below is in its original 14x14 coordinates -->
+  <g transform="matrix(1.0919 0 0 1.0919 -0.6433 -0.3103)">
+    <!-- Balanced: needle centered. Speedometer: 270-degree dial r=5.5 around (7,7.5),
+         needle at 90 degrees. All three profile icons share the dial;
+         only the needle moves.
+         White on purpose: BarIcon tints it to the module's color. -->
+    <!-- dial -->
+    <path fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"
+          d="M3.11 11.39A5.5 5.5 0 1 1 10.89 11.39"/>
+    <!-- needle + hub -->
+    <path fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+          d="M7 7.5L7.00 3.70"/>
+    <circle cx="7" cy="7.5" r="1.75" fill="#ffffff"/>
+  </g>
+</svg>

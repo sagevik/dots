@@ -1,0 +1,7 @@
+singleton CpuStat 1.0 CpuStat.qml
+singleton Disk 1.0 Disk.qml
+singleton Mango 1.0 Mango.qml
+singleton Notifs 1.0 Notifs.qml
+singleton Osd 1.0 Osd.qml
+singleton PowerProfiles 1.0 PowerProfiles.qml
+singleton Updates 1.0 Updates.qml

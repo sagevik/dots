@@ -1,0 +1,7 @@
+singleton Theme 1.0 Theme.qml
+singleton Icons 1.0 Icons.qml
+singleton Reminder 1.0 Reminder.qml
+Bar 1.0 Bar.qml
+NotificationPopups 1.0 NotificationPopups.qml
+NotificationCenter 1.0 NotificationCenter.qml
+OsdPopup 1.0 OsdPopup.qml

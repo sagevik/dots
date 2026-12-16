@@ -1,0 +1,18 @@
+#!/bin/sh
+# Clone the zsh plugins into $ZDOTDIR/plugins (idempotent; run by the installer
+# after stowing, or by hand).
+dir="${ZDOTDIR:-$HOME/.config/zsh}/plugins"
+mkdir -p "$dir"
+
+clone() {   # clone NAME URL
+    if [ -d "$dir/$1" ]; then
+        echo "$1 already installed"
+    else
+        git clone --depth 1 "$2" "$dir/$1"
+    fi
+}
+
+clone zsh-syntax-highlighting   https://github.com/zsh-users/zsh-syntax-highlighting.git
+clone zsh-autosuggestions       https://github.com/zsh-users/zsh-autosuggestions.git
+clone zsh-autoswitch-virtualenv https://github.com/MichaelAquilina/zsh-autoswitch-virtualenv.git
+echo "Done installing zsh plugins"

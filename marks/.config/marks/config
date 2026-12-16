@@ -1,0 +1,43 @@
+# marks configuration
+# Location: $XDG_CONFIG_HOME/marks/config
+
+# Automatically use the fetched page title as the bookmark name without prompting.
+# When false (default), wmenu opens pre-filled with the title so you can edit it.
+autoname = false
+
+# Default browser used when no category-specific browser is configured.
+# Use a binary name (resolved via PATH) or a full path.
+# Leave empty to auto-detect: Brave -> xdg-open -> firefox
+default_browser = chromium
+
+# -- menu appearance -----------------------------------------------------------
+menu_font   = Hack Bold 20
+menu_width  = 1600
+menu_lines  = 20
+menu_center = true
+
+# -- Categories -----------------------------------------------------------------
+# Add as many [category "name"] blocks as you like.
+# Each category gets its own bookmark file and an optional browser override.
+
+# [category "reading"]
+# file    = ~/marks/reading.txt
+# browser = chromium # inherits default_browser when omitted
+
+[category "bookmarks"]
+[prefix "BM"]
+file = ~/jcsync/bookmarks/bookmarks.txt
+
+[category "develop"]
+[prefix "DV"]
+file = ~/jcsync/bookmarks/develop.txt
+
+[category "youtube"]
+[prefix "YT"]
+file = ~/jcsync/bookmarks/youtube.txt
+
+[category "reading"]
+[prefix "RL"]
+file = ~/jcsync/bookmarks/reading.txt
+delete_on_open = true
+

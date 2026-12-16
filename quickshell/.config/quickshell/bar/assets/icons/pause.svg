@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- Pause: media is paused. Drawn on a 14x14 grid (= Theme.iconSize); outline
+       generated as polygons (curves sampled), no clip/mask needed.
+       White on purpose: BarIcon tints it to the module's color. -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M3.00 1.00 L3.00 13.00 L6.00 13.00 L6.00 1.00Z M8.00 1.00 L8.00 13.00 L11.00 13.00 L11.00 1.00Z"/>
+</svg>

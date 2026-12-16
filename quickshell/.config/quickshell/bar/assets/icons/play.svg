@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- normalized to the shared icon box (ink y 1..13, centered);
+       the drawing below is in its original 14x14 coordinates -->
+  <g transform="matrix(1.0000 0 0 1.0000 -0.9950 0.0000)">
+    <!-- Play: media is playing. Drawn on a 14x14 grid (= Theme.iconSize); outline
+         generated as polygons (curves sampled), no clip/mask needed.
+         White on purpose: BarIcon tints it to the module's color. -->
+    <path fill="#ffffff" fill-rule="evenodd" d="M3.50 1.00 L12.50 7.00 L3.50 13.00Z"/>
+  </g>
+</svg>

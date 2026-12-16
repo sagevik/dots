@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" width="14" height="14">
+  <!-- Battery outline. The level is drawn by BatteryWidget with battery-fill.svg clipped from the top. Drawn on a 14x14 grid (= Theme.iconSize); outline
+       generated as polygons (curves sampled), no clip/mask needed.
+       White on purpose: BarIcon tints it to the module's color. -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M9.00 1.00 L5.00 1.00 L5.00 2.00 L3.00 2.00 L3.00 13.00 L11.00 13.00 L11.00 2.00 L9.00 2.00Z M4.00 12.00 L4.00 3.00 L10.00 3.00 L10.00 12.00Z"/>
+</svg>

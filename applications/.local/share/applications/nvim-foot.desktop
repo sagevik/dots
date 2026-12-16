@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Neovim (foot)
+Comment=Edit text files in Neovim in a foot window
+Exec=foot -e nvim %F
+Icon=nvim
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/markdown;text/x-log;application/json;application/x-yaml;application/toml;application/x-shellscript;text/x-python;text/x-go;text/csv;application/xml;
+NoDisplay=true

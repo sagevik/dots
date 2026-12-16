@@ -1,0 +1,16 @@
+[user]
+	email = rune.sagevik@norsvin.no
+	name = Rune Sagevik
+    useConfigOnly = true
+[core]
+	editor = nvim
+[init]
+	defaultBranch = main
+[includeIf "hasconfig:remote.*.url:https://codeberg.org/**"]
+    path = ~/.config/git/.gitconfig-personal
+[includeIf "hasconfig:remote.*.url:ssh://git@codeberg.org/**"]
+    path = ~/.config/git/.gitconfig-personal
+[includeIf "hasconfig:remote.*.url:https://github.com/**"]
+    path = ~/.config/git/.gitconfig-personal
+[includeIf "hasconfig:remote.*.url:git@github.com:**"]
+    path = ~/.config/git/.gitconfig-personal
